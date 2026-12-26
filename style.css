@@ -1,0 +1,89 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    background: #ffffff;
+    color: #222;
+    width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #243b55;
+}
+
+.container p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.password-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.password-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #243b55;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #141e30;
+}
+
+.settings {
+    margin-bottom: 20px;
+}
+
+.settings label {
+    display: block;
+    margin: 12px 0;
+}
+
+#length {
+    width: 65px;
+    padding: 5px;
+}
+
+#generate-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 13px;
+    font-size: 16px;
+}
+
+#strength {
+    margin-top: 20px;
+    font-weight: bold;
+}
